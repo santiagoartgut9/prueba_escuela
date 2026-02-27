@@ -1,0 +1,559 @@
+﻿<main class="ag-l-sticky__main">
+
+
+
+
+
+<article class="ag-c-hero ag-l-section_net">
+  <img alt="DEEPTECH" class="ag-c-hero__img" height="373" src="../../../escuelaing.s3.amazonaws.com/production/images/shutterstock_2334257217.min-1440x700_dFDfhRS9304.jpg?AWSAccessKeyId=AKIAWFY3NGTFJHVI634A&amp;Signature=xRF5gpJ4X7lN%2FpbujU02WJH5yRM%3D&amp;Expires=1772845833" width="1000">
+</article>
+
+
+<section class="ag-l-section">
+  <div class="ag-l-wrap ag-l-canvas">
+    <header class="ag-o-hgroup">
+      <h2 class="ag-o-headline">DeepTech</h2>
+    </header>
+    <p>
+      Presentar el enfoque y prop&oacute;sito del sector DeepTech dentro del Portafolio de Innovaci&oacute;n.
+    </p>
+  </div>
+</section>
+
+
+<!-- SECCIÓN INTRODUCCIÓN MODIFICADA CON BULLETS ROJOS -->
+<section class="ag-l-section">
+  <div class="ag-l-wrap ag-l-canvas">
+    <header class="ag-o-hgroup">
+      <h2 class="ag-o-headline">Introducci&oacute;n: Objetivo</h2>
+    </header>
+    <p>
+      El sector DeepTech integra ciencia, ingenier&iacute;a avanzada, inteligencia artificial y validaci&oacute;n
+      tecnol&oacute;gica para responder a las demandas del pa&iacute;s frente a la transformaci&oacute;n digital y el
+      desarrollo de tecnolog&iacute;as emergentes.
+    </p>
+    <div class="ag-grid ag-grid_wrap">
+      <div class="ag-grid__size_medium ag-grid__size_1-of-2">
+        <ul class="ag-c-list-bullet-red" style="list-style-type: none; padding-left: 0;">
+          <li style="position: relative; padding-left: 25px; margin-bottom: 15px; color: #333;">
+            <span style="position: absolute; left: 0; top: 5px; color: #ff0000; font-size: 20px;">•</span>
+            Integra ciencia, ingenier&iacute;a avanzada, IA y validaci&oacute;n tecnol&oacute;gica.
+          </li>
+          <li style="position: relative; padding-left: 25px; margin-bottom: 15px; color: #333;">
+            <span style="position: absolute; left: 0; top: 5px; color: #ff0000; font-size: 20px;">•</span>
+            Articula capacidades en prototipado, simulaci&oacute;n, IA, ciencia de datos y auditor&iacute;a t&eacute;cnica.
+          </li>
+          <li style="position: relative; padding-left: 25px; margin-bottom: 15px; color: #333;">
+            <span style="position: absolute; left: 0; top: 5px; color: #ff0000; font-size: 20px;">•</span>
+            Asesora y potencia el desarrollo de software, ciberseguridad, rob&oacute;tica y automatizaci&oacute;n industrial.
+          </li>
+        </ul>
+      </div>
+      <div class="ag-grid__size_medium ag-grid__size_1-of-2">
+        <ul class="ag-c-list-bullet-red" style="list-style-type: none; padding-left: 0;">
+          <li style="position: relative; padding-left: 25px; margin-bottom: 15px; color: #333;">
+            <span style="position: absolute; left: 0; top: 5px; color: #ff0000; font-size: 20px;">•</span>
+            Responde a la transformaci&oacute;n digital y al desarrollo de tecnolog&iacute;as emergentes.
+          </li>
+          <li style="position: relative; padding-left: 25px; margin-bottom: 15px; color: #333;">
+            <span style="position: absolute; left: 0; top: 5px; color: #ff0000; font-size: 20px;">•</span>
+            Acompa&ntilde;a procesos de automatizaci&oacute;n de negocio y operaci&oacute;n.
+          </li>
+          <li style="position: relative; padding-left: 25px; margin-bottom: 15px; color: #333;">
+            <span style="position: absolute; left: 0; top: 5px; color: #ff0000; font-size: 20px;">•</span>
+            Es un pilar estrat&eacute;gico para reducir brechas entre investigaci&oacute;n y mercado.
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- SECCIÓN MODELO DE ARTICULACIÓN MODIFICADA CON BULLETS ROJOS -->
+<section class="ag-l-section">
+  <div class="ag-l-wrap ag-l-canvas">
+    <header class="ag-o-hgroup">
+      <h2 class="ag-o-headline">Modelo de Articulaci&oacute;n Universidad&ndash;Empresa&ndash;Estado</h2>
+    </header>
+    <p>
+      La Escuela articula sus capacidades con el entorno mediante un modelo de colaboraci&oacute;n que integra
+      investigaci&oacute;n, innovaci&oacute;n, desarrollo tecnol&oacute;gico y transferencia de conocimiento.
+    </p>
+    <div class="ag-grid ag-grid_wrap">
+      <div class="ag-grid__size_medium ag-grid__size_1-of-2">
+        <ul class="ag-c-list-bullet-red" style="list-style-type: none; padding-left: 0;">
+          <li style="position: relative; padding-left: 25px; margin-bottom: 15px; color: #333;">
+            <span style="position: absolute; left: 0; top: 5px; color: #ff0000; font-size: 20px;">•</span>
+            Ecosistema de innovaci&oacute;n con participaci&oacute;n activa de estudiantes, docentes, empresas y entidades p&uacute;blicas.
+          </li>
+          <li style="position: relative; padding-left: 25px; margin-bottom: 15px; color: #333;">
+            <span style="position: absolute; left: 0; top: 5px; color: #ff0000; font-size: 20px;">•</span>
+            Modelos de co-desarrollo donde se dise&ntilde;an, prototipan y validan soluciones junto a empresas.
+          </li>
+          <li style="position: relative; padding-left: 25px; margin-bottom: 15px; color: #333;">
+            <span style="position: absolute; left: 0; top: 5px; color: #ff0000; font-size: 20px;">•</span>
+            Proyectos de investigaci&oacute;n aplicada orientados a resolver retos sectoriales.
+          </li>
+        </ul>
+      </div>
+      <div class="ag-grid__size_medium ag-grid__size_1-of-2">
+        <ul class="ag-c-list-bullet-red" style="list-style-type: none; padding-left: 0;">
+          <li style="position: relative; padding-left: 25px; margin-bottom: 15px; color: #333;">
+            <span style="position: absolute; left: 0; top: 5px; color: #ff0000; font-size: 20px;">•</span>
+            Transferencia tecnol&oacute;gica a trav&eacute;s de servicios, consultor&iacute;as, pr&aacute;cticas y proyectos especiales.
+          </li>
+          <li style="position: relative; padding-left: 25px; margin-bottom: 15px; color: #333;">
+            <span style="position: absolute; left: 0; top: 5px; color: #ff0000; font-size: 20px;">•</span>
+            Relaci&oacute;n con el Estado mediante estudios, asesor&iacute;as t&eacute;cnicas y participaci&oacute;n en pol&iacute;ticas p&uacute;blicas.
+          </li>
+          <li style="position: relative; padding-left: 25px; margin-bottom: 15px; color: #333;">
+            <span style="position: absolute; left: 0; top: 5px; color: #ff0000; font-size: 20px;">•</span>
+            Alianzas estrat&eacute;gicas con instituciones nacionales e internacionales.
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- SECCIÓN COMBINADA EN UNA FILA CON DOS COLUMNAS -->
+<section class="ag-l-section">
+  <div class="ag-l-wrap ag-l-canvas">
+    <div class="ag-grid ag-grid_wrap">
+      <!-- Columna 1: ¿Qué necesita el sector DeepTech? -->
+      <div class="ag-grid__size_medium ag-grid__size_1-of-2">
+        <header class="ag-o-hgroup">
+          <h2 class="ag-o-headline">&iquest;Qu&eacute; necesita el sector DeepTech?</h2>
+        </header>
+        <ul class="ag-quick">
+          <li class="ag-quick__item">
+            <span class="ag-quick__ico">
+              <img src="https://www.escuelaing.edu.co/static/esc_web/img/icon/ico_biretta.b2afd9f51040.svg" alt="Icono validaci&oacute;n">
+            </span>
+            <strong class="ag-o-subtitle ag-quick__title">Validaci&oacute;n t&eacute;cnica y cient&iacute;fica</strong>
+            <span class="ag-quick__label">Reduce riesgo de inversi&oacute;n.</span>
+          </li>
+          <li class="ag-quick__item">
+            <span class="ag-quick__ico">
+              <img src="https://www.escuelaing.edu.co/static/esc_web/img/icon/ico_dartboard.d582dd67f71b.svg" alt="Icono integraci&oacute;n">
+            </span>
+            <strong class="ag-o-subtitle ag-quick__title">Integraci&oacute;n de IA y anal&iacute;tica</strong>
+            <span class="ag-quick__label">Procesos industriales m&aacute;s inteligentes.</span>
+          </li>
+          <li class="ag-quick__item">
+            <span class="ag-quick__ico">
+              <img src="https://www.escuelaing.edu.co/static/esc_web/img/icon/ico_reader.a66e4147875f.svg" alt="Icono prototipado">
+            </span>
+            <strong class="ag-o-subtitle ag-quick__title">Espacios de prototipado</strong>
+            <span class="ag-quick__label">Co-desarrollo con academia.</span>
+          </li>
+          <li class="ag-quick__item">
+            <span class="ag-quick__ico">
+              <img src="https://www.escuelaing.edu.co/static/esc_web/img/icon/ico_calendar.c71db2ea2fa6.svg" alt="Icono simulaci&oacute;n">
+            </span>
+            <strong class="ag-o-subtitle ag-quick__title">Simulaci&oacute;n avanzada</strong>
+            <span class="ag-quick__label">Optimiza tecnolog&iacute;as emergentes.</span>
+          </li>
+          <li class="ag-quick__item">
+            <span class="ag-quick__ico">
+              <img src="https://www.escuelaing.edu.co/static/esc_web/img/icon/ico_cost.4dd2ccfb0a4e.svg" alt="Icono evaluaci&oacute;n">
+            </span>
+            <strong class="ag-o-subtitle ag-quick__title">Acompa&ntilde;amiento para TRL</strong>
+            <span class="ag-quick__label">Evaluaciones t&eacute;cnicas confiables.</span>
+          </li>
+          <li class="ag-quick__item">
+            <span class="ag-quick__ico">
+              <img src="https://www.escuelaing.edu.co/static/esc_web/img/icon/ico_apple.b06ef63f4b31.svg" alt="Icono implementaci&oacute;n">
+            </span>
+            <strong class="ag-o-subtitle ag-quick__title">Soluciones tecnol&oacute;gicas a medida</strong>
+            <span class="ag-quick__label">Asesor&iacute;a en implementaci&oacute;n.</span>
+          </li>
+        </ul>
+      </div>
+      
+      <!-- Columna 2: Capacidades de la Escuela en DeepTech -->
+      <div class="ag-grid__size_medium ag-grid__size_1-of-2">
+        <header class="ag-o-hgroup">
+          <h2 class="ag-o-headline">Capacidades de la Escuela en DeepTech</h2>
+        </header>
+        <ul class="ag-quick">
+          <li class="ag-quick__item">
+            <span class="ag-quick__ico">
+              <img src="https://www.escuelaing.edu.co/static/esc_web/img/icon/ico_reader.a66e4147875f.svg" alt="Icono laboratorio">
+            </span>
+            <strong class="ag-o-subtitle ag-quick__title">Laboratorio de Plataformas Computacionales</strong>
+            <span class="ag-quick__label">Infraestructura para desarrollo tecnol&oacute;gico.</span>
+          </li>
+          <li class="ag-quick__item">
+            <span class="ag-quick__ico">
+              <img src="https://www.escuelaing.edu.co/static/esc_web/img/icon/ico_biretta.b2afd9f51040.svg" alt="Icono prototipado">
+            </span>
+            <strong class="ag-o-subtitle ag-quick__title">Laboratorio de Prototipado y Manufactura Digital</strong>
+            <span class="ag-quick__label">Dise&ntilde;o y fabricaci&oacute;n avanzada.</span>
+          </li>
+          <li class="ag-quick__item">
+            <span class="ag-quick__ico">
+              <img src="https://www.escuelaing.edu.co/static/esc_web/img/icon/ico_dartboard.d582dd67f71b.svg" alt="Icono IA">
+            </span>
+            <strong class="ag-o-subtitle ag-quick__title">Equipos de IA, datos, rob&oacute;tica y automatizaci&oacute;n</strong>
+            <span class="ag-quick__label">Talento especializado.</span>
+          </li>
+          <li class="ag-quick__item">
+            <span class="ag-quick__ico">
+              <img src="https://www.escuelaing.edu.co/static/esc_web/img/icon/ico_cost.4dd2ccfb0a4e.svg" alt="Icono simulaci&oacute;n">
+            </span>
+            <strong class="ag-o-subtitle ag-quick__title">Experiencia en simulaci&oacute;n (CAE / CFD / FEA)</strong>
+            <span class="ag-quick__label">Optimiza dise&ntilde;os y procesos.</span>
+          </li>
+          <li class="ag-quick__item">
+            <span class="ag-quick__ico">
+              <img src="https://www.escuelaing.edu.co/static/esc_web/img/icon/ico_medal.65ee48cdce65.svg" alt="Icono grupos de investigaci&oacute;n">
+            </span>
+            <strong class="ag-o-subtitle ag-quick__title">Grupos de investigaci&oacute;n especializados</strong>
+            <span class="ag-quick__label">Automatizaci&oacute;n, rob&oacute;tica, ciberseguridad e ingenier&iacute;a de software.</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- SECCIÓN EJES ESTRATÉGICOS MEJORADA -->
+<section class="ag-l-section" style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); padding: 40px 0;">
+  <div class="ag-l-wrap ag-l-canvas">
+    <header class="ag-o-hgroup" style="text-align: center; margin-bottom: 40px;">
+      <h2 class="ag-o-headline" style="color: #2c3e50; font-size: 2.5rem; position: relative; display: inline-block;">
+        Ejes estrat&eacute;gicos
+        <span style="display: block; width: 80px; height: 4px; background: #e74c3c; margin: 15px auto 0;"></span>
+      </h2>
+      <p style="color: #7f8c8d; font-size: 1.2rem; max-width: 800px; margin: 20px auto 0;">
+        Nuestros ejes estratégicos definen el rumbo de la innovación DeepTech, integrando tecnología avanzada con soluciones prácticas para el sector empresarial.
+      </p>
+    </header>
+    
+    <div class="ag-grid ag-grid_wrap">
+      <!-- Eje 1 -->
+      <div class="ag-grid__size_medium ag-grid__size_1-of-2">
+        <article class="ag-c-card-tab" style="background: white; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); border: none; overflow: hidden; transition: transform 0.3s ease, box-shadow 0.3s ease; height: 100%;">
+          <header class="ag-c-card-tab__header" style="background: linear-gradient(135deg, #3498db 0%, #2980b9 100%); padding: 25px 20px; border-bottom: none;">
+            <h3 class="ag-o-subtitle ag-o-head-brand" style="color: white; font-size: 1.4rem; margin: 0; display: flex; align-items: center;">
+              <span style="display: inline-block; width: 30px; height: 30px; background: rgba(255,255,255,0.2); border-radius: 50%; text-align: center; line-height: 30px; margin-right: 10px;">1</span>
+              Eje 1: Validaci&oacute;n Tecnol&oacute;gica y Prototipado
+            </h3>
+          </header>
+          <div class="ag-c-card-tab__content" style="padding: 25px 20px;">
+            <ul class="ag-c-card__quick" style="list-style: none; padding-left: 0;">
+              <li class="ag-c-card__item" style="padding: 10px 0; border-bottom: 1px solid #eee; position: relative; padding-left: 25px;">
+                <span style="position: absolute; left: 0; color: #3498db; font-weight: bold;">✓</span>
+                Dise&ntilde;o 3D, manufactura y ensamble.
+              </li>
+              <li class="ag-c-card__item" style="padding: 10px 0; border-bottom: 1px solid #eee; position: relative; padding-left: 25px;">
+                <span style="position: absolute; left: 0; color: #3498db; font-weight: bold;">✓</span>
+                Prototipos funcionales y pruebas de desempe&ntilde;o.
+              </li>
+              <li class="ag-c-card__item" style="padding: 10px 0; border-bottom: 1px solid #eee; position: relative; padding-left: 25px;">
+                <span style="position: absolute; left: 0; color: #3498db; font-weight: bold;">✓</span>
+                Evaluaci&oacute;n de madurez tecnol&oacute;gica (TRL).
+              </li>
+              <li class="ag-c-card__item" style="padding: 10px 0; border-bottom: 1px solid #eee; position: relative; padding-left: 25px;">
+                <span style="position: absolute; left: 0; color: #3498db; font-weight: bold;">✓</span>
+                Iteraci&oacute;n t&eacute;cnica para ajuste r&aacute;pido.
+              </li>
+              <li class="ag-c-card__item" style="padding: 10px 0; position: relative; padding-left: 25px;">
+                <span style="position: absolute; left: 0; color: #3498db; font-weight: bold;">✓</span>
+                Acompa&ntilde;amiento experto para reducci&oacute;n de riesgo t&eacute;cnico.
+              </li>
+            </ul>
+          </div>
+          <div class="ag-c-card-tab__content ag-c-card-tab__band" style="background: #f8f9fa; padding: 20px; border-top: 3px solid #3498db;">
+            <h4 class="ag-o-subtitle" style="color: #2c3e50; font-size: 1.2rem; margin-top: 0; display: flex; align-items: center;">
+              <span style="color: #3498db; margin-right: 8px;">▶</span>
+              Resultados esperados
+            </h4>
+            <ul class="ag-c-card__quick" style="list-style: none; padding-left: 0; margin-bottom: 0;">
+              <li class="ag-c-card__item" style="padding: 8px 0; color: #27ae60;">
+                <strong style="color: #27ae60;">✓</strong> Reducci&oacute;n de riesgo tecnol&oacute;gico.
+              </li>
+              <li class="ag-c-card__item" style="padding: 8px 0; color: #27ae60;">
+                <strong style="color: #27ae60;">✓</strong> M&aacute;s proyectos aptos para escalamiento.
+              </li>
+              <li class="ag-c-card__item" style="padding: 8px 0; color: #27ae60;">
+                <strong style="color: #27ae60;">✓</strong> Evidencia t&eacute;cnica para inversionistas y entidades p&uacute;blicas.
+              </li>
+            </ul>
+          </div>
+        </article>
+      </div>
+      
+      <!-- Eje 2 -->
+      <div class="ag-grid__size_medium ag-grid__size_1-of-2">
+        <article class="ag-c-card-tab" style="background: white; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); border: none; overflow: hidden; transition: transform 0.3s ease, box-shadow 0.3s ease; height: 100%;">
+          <header class="ag-c-card-tab__header" style="background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%); padding: 25px 20px; border-bottom: none;">
+            <h3 class="ag-o-subtitle ag-o-head-brand" style="color: white; font-size: 1.4rem; margin: 0; display: flex; align-items: center;">
+              <span style="display: inline-block; width: 30px; height: 30px; background: rgba(255,255,255,0.2); border-radius: 50%; text-align: center; line-height: 30px; margin-right: 10px;">2</span>
+              Eje 2: Simulaci&oacute;n Avanzada y Optimizaci&oacute;n
+            </h3>
+          </header>
+          <div class="ag-c-card-tab__content" style="padding: 25px 20px;">
+            <ul class="ag-c-card__quick" style="list-style: none; padding-left: 0;">
+              <li class="ag-c-card__item" style="padding: 10px 0; border-bottom: 1px solid #eee; position: relative; padding-left: 25px;">
+                <span style="position: absolute; left: 0; color: #2ecc71; font-weight: bold;">✓</span>
+                Simulaci&oacute;n mec&aacute;nica, t&eacute;rmica, el&eacute;ctrica y fluidodin&aacute;mica.
+              </li>
+              <li class="ag-c-card__item" style="padding: 10px 0; border-bottom: 1px solid #eee; position: relative; padding-left: 25px;">
+                <span style="position: absolute; left: 0; color: #2ecc71; font-weight: bold;">✓</span>
+                Predicci&oacute;n de fallas y an&aacute;lisis estructural.
+              </li>
+              <li class="ag-c-card__item" style="padding: 10px 0; border-bottom: 1px solid #eee; position: relative; padding-left: 25px;">
+                <span style="position: absolute; left: 0; color: #2ecc71; font-weight: bold;">✓</span>
+                Optimizaci&oacute;n digital de dise&ntilde;os y procesos.
+              </li>
+              <li class="ag-c-card__item" style="padding: 10px 0; position: relative; padding-left: 25px;">
+                <span style="position: absolute; left: 0; color: #2ecc71; font-weight: bold;">✓</span>
+                Validaci&oacute;n virtual antes de pruebas f&iacute;sicas.
+              </li>
+            </ul>
+          </div>
+          <div class="ag-c-card-tab__content ag-c-card-tab__band" style="background: #f8f9fa; padding: 20px; border-top: 3px solid #2ecc71;">
+            <h4 class="ag-o-subtitle" style="color: #2c3e50; font-size: 1.2rem; margin-top: 0; display: flex; align-items: center;">
+              <span style="color: #2ecc71; margin-right: 8px;">▶</span>
+              Resultados esperados
+            </h4>
+            <ul class="ag-c-card__quick" style="list-style: none; padding-left: 0; margin-bottom: 0;">
+              <li class="ag-c-card__item" style="padding: 8px 0; color: #27ae60;">
+                <strong style="color: #27ae60;">✓</strong> Ahorro del 40%&ndash;70% en desarrollo.
+              </li>
+              <li class="ag-c-card__item" style="padding: 8px 0; color: #27ae60;">
+                <strong style="color: #27ae60;">✓</strong> Dise&ntilde;o m&aacute;s preciso y confiable.
+              </li>
+              <li class="ag-c-card__item" style="padding: 8px 0; color: #27ae60;">
+                <strong style="color: #27ae60;">✓</strong> Identificaci&oacute;n temprana de fallas.
+              </li>
+            </ul>
+          </div>
+        </article>
+      </div>
+      
+      <!-- Eje 3 -->
+      <div class="ag-grid__size_medium ag-grid__size_1-of-2">
+        <article class="ag-c-card-tab" style="background: white; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); border: none; overflow: hidden; transition: transform 0.3s ease, box-shadow 0.3s ease; height: 100%;">
+          <header class="ag-c-card-tab__header" style="background: linear-gradient(135deg, #9b59b6 0%, #8e44ad 100%); padding: 25px 20px; border-bottom: none;">
+            <h3 class="ag-o-subtitle ag-o-head-brand" style="color: white; font-size: 1.4rem; margin: 0; display: flex; align-items: center;">
+              <span style="display: inline-block; width: 30px; height: 30px; background: rgba(255,255,255,0.2); border-radius: 50%; text-align: center; line-height: 30px; margin-right: 10px;">3</span>
+              Eje 3: Ingenier&iacute;a de software, Ciencia de Datos e IA
+            </h3>
+          </header>
+          <div class="ag-c-card-tab__content" style="padding: 25px 20px;">
+            <ul class="ag-c-card__quick" style="list-style: none; padding-left: 0;">
+              <li class="ag-c-card__item" style="padding: 10px 0; border-bottom: 1px solid #eee; position: relative; padding-left: 25px;">
+                <span style="position: absolute; left: 0; color: #9b59b6; font-weight: bold;">✓</span>
+                Machine learning y deep learning.
+              </li>
+              <li class="ag-c-card__item" style="padding: 10px 0; border-bottom: 1px solid #eee; position: relative; padding-left: 25px;">
+                <span style="position: absolute; left: 0; color: #9b59b6; font-weight: bold;">✓</span>
+                Mantenimiento predictivo y monitoreo inteligente.
+              </li>
+              <li class="ag-c-card__item" style="padding: 10px 0; border-bottom: 1px solid #eee; position: relative; padding-left: 25px;">
+                <span style="position: absolute; left: 0; color: #9b59b6; font-weight: bold;">✓</span>
+                Big data industrial.
+              </li>
+              <li class="ag-c-card__item" style="padding: 10px 0; border-bottom: 1px solid #eee; position: relative; padding-left: 25px;">
+                <span style="position: absolute; left: 0; color: #9b59b6; font-weight: bold;">✓</span>
+                Automatizaci&oacute;n de decisiones.
+              </li>
+              <li class="ag-c-card__item" style="padding: 10px 0; position: relative; padding-left: 25px;">
+                <span style="position: absolute; left: 0; color: #9b59b6; font-weight: bold;">✓</span>
+                Modelos de predicci&oacute;n y optimizaci&oacute;n.
+              </li>
+            </ul>
+          </div>
+          <div class="ag-c-card-tab__content ag-c-card-tab__band" style="background: #f8f9fa; padding: 20px; border-top: 3px solid #9b59b6;">
+            <h4 class="ag-o-subtitle" style="color: #2c3e50; font-size: 1.2rem; margin-top: 0; display: flex; align-items: center;">
+              <span style="color: #9b59b6; margin-right: 8px;">▶</span>
+              Resultados esperados
+            </h4>
+            <ul class="ag-c-card__quick" style="list-style: none; padding-left: 0; margin-bottom: 0;">
+              <li class="ag-c-card__item" style="padding: 8px 0; color: #27ae60;">
+                <strong style="color: #27ae60;">✓</strong> Procesos m&aacute;s eficientes y confiables.
+              </li>
+              <li class="ag-c-card__item" style="padding: 8px 0; color: #27ae60;">
+                <strong style="color: #27ae60;">✓</strong> Reducci&oacute;n de fallas operacionales.
+              </li>
+              <li class="ag-c-card__item" style="padding: 8px 0; color: #27ae60;">
+                <strong style="color: #27ae60;">✓</strong> Nuevos servicios intensivos en datos.
+              </li>
+            </ul>
+          </div>
+        </article>
+      </div>
+      
+      <!-- Eje 4 -->
+      <div class="ag-grid__size_medium ag-grid__size_1-of-2">
+        <article class="ag-c-card-tab" style="background: white; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); border: none; overflow: hidden; transition: transform 0.3s ease, box-shadow 0.3s ease; height: 100%;">
+          <header class="ag-c-card-tab__header" style="background: linear-gradient(135deg, #e67e22 0%, #d35400 100%); padding: 25px 20px; border-bottom: none;">
+            <h3 class="ag-o-subtitle ag-o-head-brand" style="color: white; font-size: 1.4rem; margin: 0; display: flex; align-items: center;">
+              <span style="display: inline-block; width: 30px; height: 30px; background: rgba(255,255,255,0.2); border-radius: 50%; text-align: center; line-height: 30px; margin-right: 10px;">4</span>
+              Eje 4: Gemelos Digitales e Integraci&oacute;n Ciberf&iacute;sica
+            </h3>
+          </header>
+          <div class="ag-c-card-tab__content" style="padding: 25px 20px;">
+            <ul class="ag-c-card__quick" style="list-style: none; padding-left: 0;">
+              <li class="ag-c-card__item" style="padding: 10px 0; border-bottom: 1px solid #eee; position: relative; padding-left: 25px;">
+                <span style="position: absolute; left: 0; color: #e67e22; font-weight: bold;">✓</span>
+                R&eacute;plicas digitales conectadas a sensores reales.
+              </li>
+              <li class="ag-c-card__item" style="padding: 10px 0; border-bottom: 1px solid #eee; position: relative; padding-left: 25px;">
+                <span style="position: absolute; left: 0; color: #e67e22; font-weight: bold;">✓</span>
+                Modelos din&aacute;micos de sistemas energ&eacute;ticos, urbanos e industriales.
+              </li>
+              <li class="ag-c-card__item" style="padding: 10px 0; border-bottom: 1px solid #eee; position: relative; padding-left: 25px;">
+                <span style="position: absolute; left: 0; color: #e67e22; font-weight: bold;">✓</span>
+                Integraci&oacute;n con IoT, SCADA y automatizaci&oacute;n.
+              </li>
+              <li class="ag-c-card__item" style="padding: 10px 0; border-bottom: 1px solid #eee; position: relative; padding-left: 25px;">
+                <span style="position: absolute; left: 0; color: #e67e22; font-weight: bold;">✓</span>
+                Simulaci&oacute;n de escenarios cr&iacute;ticos.
+              </li>
+              <li class="ag-c-card__item" style="padding: 10px 0; position: relative; padding-left: 25px;">
+                <span style="position: absolute; left: 0; color: #e67e22; font-weight: bold;">✓</span>
+                Monitoreo en tiempo real.
+              </li>
+            </ul>
+          </div>
+          <div class="ag-c-card-tab__content ag-c-card-tab__band" style="background: #f8f9fa; padding: 20px; border-top: 3px solid #e67e22;">
+            <h4 class="ag-o-subtitle" style="color: #2c3e50; font-size: 1.2rem; margin-top: 0; display: flex; align-items: center;">
+              <span style="color: #e67e22; margin-right: 8px;">▶</span>
+              Resultados esperados
+            </h4>
+            <ul class="ag-c-card__quick" style="list-style: none; padding-left: 0; margin-bottom: 0;">
+              <li class="ag-c-card__item" style="padding: 8px 0; color: #27ae60;">
+                <strong style="color: #27ae60;">✓</strong> Reducci&oacute;n de riesgos operacionales.
+              </li>
+              <li class="ag-c-card__item" style="padding: 8px 0; color: #27ae60;">
+                <strong style="color: #27ae60;">✓</strong> Mejor control y trazabilidad.
+              </li>
+              <li class="ag-c-card__item" style="padding: 8px 0; color: #27ae60;">
+                <strong style="color: #27ae60;">✓</strong> Infraestructura optimizada.
+              </li>
+            </ul>
+          </div>
+        </article>
+      </div>
+      
+      <!-- Eje 5 -->
+      <div class="ag-grid__size_medium ag-grid__size_1-of-2">
+        <article class="ag-c-card-tab" style="background: white; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); border: none; overflow: hidden; transition: transform 0.3s ease, box-shadow 0.3s ease; height: 100%;">
+          <header class="ag-c-card-tab__header" style="background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%); padding: 25px 20px; border-bottom: none;">
+            <h3 class="ag-o-subtitle ag-o-head-brand" style="color: white; font-size: 1.4rem; margin: 0; display: flex; align-items: center;">
+              <span style="display: inline-block; width: 30px; height: 30px; background: rgba(255,255,255,0.2); border-radius: 50%; text-align: center; line-height: 30px; margin-right: 10px;">5</span>
+              Eje 5: Due Diligence T&eacute;cnico y Auditor&iacute;a DeepTech
+            </h3>
+          </header>
+          <div class="ag-c-card-tab__content" style="padding: 25px 20px;">
+            <ul class="ag-c-card__quick" style="list-style: none; padding-left: 0;">
+              <li class="ag-c-card__item" style="padding: 10px 0; border-bottom: 1px solid #eee; position: relative; padding-left: 25px;">
+                <span style="position: absolute; left: 0; color: #e74c3c; font-weight: bold;">✓</span>
+                Auditor&iacute;a t&eacute;cnica basada en est&aacute;ndares cient&iacute;ficos.
+              </li>
+              <li class="ag-c-card__item" style="padding: 10px 0; border-bottom: 1px solid #eee; position: relative; padding-left: 25px;">
+                <span style="position: absolute; left: 0; color: #e74c3c; font-weight: bold;">✓</span>
+                Certificaci&oacute;n de madurez tecnol&oacute;gica (TRL).
+              </li>
+              <li class="ag-c-card__item" style="padding: 10px 0; border-bottom: 1px solid #eee; position: relative; padding-left: 25px;">
+                <span style="position: absolute; left: 0; color: #e74c3c; font-weight: bold;">✓</span>
+                Evaluaci&oacute;n de riesgos tecnol&oacute;gicos y ciberseguridad.
+              </li>
+              <li class="ag-c-card__item" style="padding: 10px 0; border-bottom: 1px solid #eee; position: relative; padding-left: 25px;">
+                <span style="position: absolute; left: 0; color: #e74c3c; font-weight: bold;">✓</span>
+                Revisi&oacute;n de prototipos, pruebas y documentaci&oacute;n t&eacute;cnica.
+              </li>
+              <li class="ag-c-card__item" style="padding: 10px 0; position: relative; padding-left: 25px;">
+                <span style="position: absolute; left: 0; color: #e74c3c; font-weight: bold;">✓</span>
+                Acompa&ntilde;amiento a fondos, empresas y Estado.
+              </li>
+            </ul>
+          </div>
+          <div class="ag-c-card-tab__content ag-c-card-tab__band" style="background: #f8f9fa; padding: 20px; border-top: 3px solid #e74c3c;">
+            <h4 class="ag-o-subtitle" style="color: #2c3e50; font-size: 1.2rem; margin-top: 0; display: flex; align-items: center;">
+              <span style="color: #e74c3c; margin-right: 8px;">▶</span>
+              Resultados esperados
+            </h4>
+            <ul class="ag-c-card__quick" style="list-style: none; padding-left: 0; margin-bottom: 0;">
+              <li class="ag-c-card__item" style="padding: 8px 0; color: #27ae60;">
+                <strong style="color: #27ae60;">✓</strong> Menor riesgo de inversi&oacute;n.
+              </li>
+              <li class="ag-c-card__item" style="padding: 8px 0; color: #27ae60;">
+                <strong style="color: #27ae60;">✓</strong> Aumento de la confianza en tecnolog&iacute;as emergentes.
+              </li>
+              <li class="ag-c-card__item" style="padding: 8px 0; color: #27ae60;">
+                <strong style="color: #27ae60;">✓</strong> Mayor financiamiento para proyectos DeepTech nacionales.
+              </li>
+            </ul>
+          </div>
+        </article>
+      </div>
+      
+      <!-- Eje 6 -->
+      <div class="ag-grid__size_medium ag-grid__size_1-of-2">
+        <article class="ag-c-card-tab" style="background: white; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); border: none; overflow: hidden; transition: transform 0.3s ease, box-shadow 0.3s ease; height: 100%;">
+          <header class="ag-c-card-tab__header" style="background: linear-gradient(135deg, #1abc9c 0%, #16a085 100%); padding: 25px 20px; border-bottom: none;">
+            <h3 class="ag-o-subtitle ag-o-head-brand" style="color: white; font-size: 1.4rem; margin: 0; display: flex; align-items: center;">
+              <span style="display: inline-block; width: 30px; height: 30px; background: rgba(255,255,255,0.2); border-radius: 50%; text-align: center; line-height: 30px; margin-right: 10px;">6</span>
+              Eje 6: Gesti&oacute;n de Innovaci&oacute;n y Tecnolog&iacute;a
+            </h3>
+          </header>
+          <div class="ag-c-card-tab__content" style="padding: 25px 20px;">
+            <ul class="ag-c-card__quick" style="list-style: none; padding-left: 0;">
+              <li class="ag-c-card__item" style="padding: 10px 0; border-bottom: 1px solid #eee; position: relative; padding-left: 25px;">
+                <span style="position: absolute; left: 0; color: #1abc9c; font-weight: bold;">✓</span>
+                Identificamos el problema real.
+              </li>
+              <li class="ag-c-card__item" style="padding: 10px 0; border-bottom: 1px solid #eee; position: relative; padding-left: 25px;">
+                <span style="position: absolute; left: 0; color: #1abc9c; font-weight: bold;">✓</span>
+                Evaluamos la capacidad instalada.
+              </li>
+              <li class="ag-c-card__item" style="padding: 10px 0; border-bottom: 1px solid #eee; position: relative; padding-left: 25px;">
+                <span style="position: absolute; left: 0; color: #1abc9c; font-weight: bold;">✓</span>
+                Definimos la soluci&oacute;n tecnol&oacute;gica adecuada.
+              </li>
+              <li class="ag-c-card__item" style="padding: 10px 0; border-bottom: 1px solid #eee; position: relative; padding-left: 25px;">
+                <span style="position: absolute; left: 0; color: #1abc9c; font-weight: bold;">✓</span>
+                Dise&ntilde;amos soluciones con software, IA y Big Data.
+              </li>
+              <li class="ag-c-card__item" style="padding: 10px 0; position: relative; padding-left: 25px;">
+                <span style="position: absolute; left: 0; color: #1abc9c; font-weight: bold;">✓</span>
+                Acompa&ntilde;amos la implementaci&oacute;n.
+              </li>
+            </ul>
+          </div>
+          <div class="ag-c-card-tab__content ag-c-card-tab__band" style="background: #f8f9fa; padding: 20px; border-top: 3px solid #1abc9c;">
+            <h4 class="ag-o-subtitle" style="color: #2c3e50; font-size: 1.2rem; margin-top: 0; display: flex; align-items: center;">
+              <span style="color: #1abc9c; margin-right: 8px;">▶</span>
+              Resultados esperados
+            </h4>
+            <ul class="ag-c-card__quick" style="list-style: none; padding-left: 0; margin-bottom: 0;">
+              <li class="ag-c-card__item" style="padding: 8px 0; color: #27ae60;">
+                <strong style="color: #27ae60;">✓</strong> Menos riesgos y costos.
+              </li>
+              <li class="ag-c-card__item" style="padding: 8px 0; color: #27ae60;">
+                <strong style="color: #27ae60;">✓</strong> Soluciones ajustadas al tama&ntilde;o y realidad de la empresa.
+              </li>
+              <li class="ag-c-card__item" style="padding: 8px 0; color: #27ae60;">
+                <strong style="color: #27ae60;">✓</strong> Mejor aprovechamiento de tecnolog&iacute;a existente.
+              </li>
+              <li class="ag-c-card__item" style="padding: 8px 0; color: #27ae60;">
+                <strong style="color: #27ae60;">✓</strong> Adopci&oacute;n tecnol&oacute;gica efectiva y sostenible.
+              </li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+</main>
